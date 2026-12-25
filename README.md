@@ -8,6 +8,8 @@
 
 The script answers the first questions of a server check: how busy is the CPU, how much memory and disk are left, and which processes use the most resources. It relies on tools that ship with most Linux distributions, does not need root, and installs nothing.
 
+Project page: https://roadmap.sh/projects/server-stats, a project idea from roadmap.sh.
+
 ## Features
 
 - Total CPU usage across all cores, measured over a configurable interval.
