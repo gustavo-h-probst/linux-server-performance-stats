@@ -8,6 +8,8 @@ O `server-stats.sh` é um script Bash de arquivo único que mostra no terminal a
 
 O script responde às primeiras perguntas da verificação de um servidor: quanto da CPU está em uso, quanto resta de memória e de disco e quais processos consomem mais recursos. Ele usa ferramentas que já vêm na maioria das distribuições Linux, não precisa de root e não instala nada.
 
+Página do projeto: https://roadmap.sh/projects/server-stats, uma proposta de projeto do roadmap.sh.
+
 ## Funcionalidades
 
 - Uso total da CPU, somando todos os núcleos, medido em um intervalo configurável.
